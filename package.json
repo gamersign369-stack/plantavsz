@@ -1,7 +1,7 @@
 {
-  "name": "patio-tactico-online",
+  "name": "plantavsz-team-fight-pvp-and-pve",
   "version": "1.0.0",
-  "description": "Servidor online (VS) de Patio Tactico: sirve el juego y empareja jugadores por WebSocket",
+  "description": "Servidor online (VS) de PlantaVSZ Team-fight PVP and PVE: sirve el juego y empareja jugadores por WebSocket",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
   "engines": { "node": ">=18" },

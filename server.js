@@ -1,4 +1,4 @@
-/* Patio Táctico — servidor online (modo VS)
+/* PlantaVSZ Team-fight PVP and PVE — servidor online
    - Sirve el juego por HTTP(S) desde ./public
    - Empareja jugadores por WebSocket (sala con código o cola rápida)
    - Ejecuta la MISMA simulación determinista del juego (data.js + core.js) para dar el veredicto de cada ronda */
@@ -8,7 +8,7 @@ const { WebSocketServer } = require('ws');
 
 const PORT = process.env.PORT || 8080;
 const ROOT = fs.existsSync(path.join(__dirname, 'public')) ? path.join(__dirname, 'public') : path.join(__dirname, '..');
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.json': 'application/json', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg', '.wav': 'audio/wav' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg', '.wav': 'audio/wav' };
 
 /* ---------- simulación (Core del juego dentro de un contexto vm) ---------- */
 const SRC = ['data.js', 'core.js'].map(f => fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'));
@@ -173,5 +173,5 @@ wss.on('connection', ws => {
   ws.on('close', () => leave(ws)); ws.on('error', () => {});
 });
 setInterval(() => { for (const ws of wss.clients) { if (!ws.alive) { ws.terminate(); continue; } ws.alive = false; try { ws.ping(); } catch (e) {} } }, 25000);
-server.listen(PORT, () => console.log('Patio Táctico online escuchando en el puerto ' + PORT));
+server.listen(PORT, () => console.log('PlantaVSZ Team-fight PVP and PVE online escuchando en el puerto ' + PORT));
 module.exports = { simulate, sanitize };
