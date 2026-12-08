@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://plantavsz.onrender.com/sitemap.xml
