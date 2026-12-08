@@ -197,7 +197,7 @@ function titleScreen() {
   for (const [id, x, y, yw] of L) { ctx.fillStyle = 'rgba(10,0,30,.35)'; ctx.beginPath(); ctx.ellipse(x, y, 70, 18, 0, 0, 7); ctx.fill(); showModel(id, x, y, 150, yw + Math.sin(t + x) * .2, 'idle'); }
   txt('PlantaVSZ', 960, 250, { size: 170, font: 'Baloo2', weight: 800, align: 'center', col: '#ffe94a', stroke: '#3a1a00', sw: 22, shadow: 1 });
   txt('Team-fight  PVP  and  PVE', 960, 345, { size: 74, font: 'Baloo2', weight: 800, align: 'center', col: '#9bff5a', stroke: '#124a08', sw: 14 });
-  txt('Plantas vs Zombis · Auto Battler táctico · 10 rondas · 22 unidades', 960, 405, { size: 34, align: 'center', col: '#fff', stroke: '#2a1450', sw: 8 });
+  txt('Auto Battler táctico · 10 rondas · 22 unidades', 960, 405, { size: 34, align: 'center', col: '#fff', stroke: '#2a1450', sw: 8 });
   if (button(710, 520, 500, 110, '¡JUGAR!', { size: 64, wobble: 1 })) { S.screen = 'side'; }
   if (window.PT_OFFLINE) txt('Modo online: disponible en la versión con servidor', 960, 668, { size: 28, align: 'center', col: '#bfa8ff', weight: 600 });
   else if (button(710, 660, 500, 100, 'JUGAR ONLINE', { size: 48, c1: '#6ad0ff', c2: '#2a7ad0', dark: '#0a2a5a' })) { G.MP.err = ''; S.screen = 'online'; }
