@@ -1,0 +1,9 @@
+{
+  "name": "patio-tactico-online",
+  "version": "1.0.0",
+  "description": "Servidor online (VS) de Patio Tactico: sirve el juego y empareja jugadores por WebSocket",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}

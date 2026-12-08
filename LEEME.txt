@@ -1,0 +1,21 @@
+PlantaVSZ Team-fight PVP and PVE - ONLINE (2 jugadores)
+
+COMO JUGAR (3 pasos):
+ 1. Haz doble clic en  Jugar_Online.bat
+    (la primera vez descarga solo un programita de 30 MB; espera un momento)
+ 2. Aparece un enlace  https://....trycloudflare.com  (tambien se abre solo y se copia).
+    Pasale ese enlace a tu amigo por WhatsApp.
+ 3. Los dos entran al enlace -> JUGAR ONLINE -> uno pulsa CREAR SALA y le dice el codigo
+    de 4 letras al otro, que lo escribe y pulsa ENTRAR.
+
+IMPORTANTE: tu PC debe estar encendida y la ventana negra abierta mientras juegan.
+Solo necesitas Node.js (ya lo tienes). No hay que instalar nada mas.
+
+Reglas del VS: 3 vidas, 60 s por ronda para elegir y colocar (3 min en rondas con tienda),
+el patio rival esta oculto por la niebla hasta que empieza la pelea.
+
+MODOS (se elige arriba en JUGAR ONLINE, al crear la sala):
+ - NORMAL: 3 vidas cada uno.
+ - EXTENDIDO: 10 rondas, 1 punto por ronda (la 10 vale 3), gana el de mas puntos.
+ - CO-OP: los dos juntos en el mismo patio contra la IA. 5 vidas compartidas, 10 rondas,
+   2 elecciones cada uno por ronda. Ves las unidades de tu companero con un aro azul.
